@@ -1,2 +1,2 @@
 # Mod-DLL-for-gtag-copy
-Mod dll
+DLL for copy!
